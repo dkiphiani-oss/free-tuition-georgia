@@ -1,0 +1,61 @@
+Additional checks (December 2026). Percentage points; standard errors clustered by percentile unless noted.
+
+NOTE: the 'breakdown Mbar' and bounds in the next block come from a simplified approximation (idn.py).
+They are superseded by the HonestDiD results in hd_rm_*.csv and hd_sd_*.csv, which the paper reports
+(breakdown 2.3 / 2.9; robust 95% CI at Mbar = 1: [-15.9, -5.4] / [-18.8, -7.7]).
+
+EVENT STUDY (reference 2025)                  First choice private | Placed in private
+beta_2026                                     -10.3 (1.0)          | -12.9 (1.2)
+largest year-to-year pre-period change         3.2                 |  3.1
+breakdown Mbar (relative magnitudes)           2.6                 |  3.4
+identified set + 95% CI at Mbar = 1           [-15.5, -5.1]        | [-18.4, -7.4]
+
+DOSE BINS vs dose < GEL 50 (bin-specific linear trends)
+GEL 50-499 (mean 210)                         -10.3 (1.3)          |  -7.5 (1.5)
+GEL 500-1,499 (mean 1,010)                    -12.5 (1.1)          | -17.4 (1.4)
+GEL 1,500+ (mean 1,890)                       -16.4 (1.6)          | -21.5 (1.8)
+
+PLACEBO REFORM YEARS (data up to placebo year, dose trend)
+2023                                          +0.5 (0.7) p=.45     | -1.1 (0.7) p=.16
+2024                                          -1.7 (0.6) p=.004    | -2.3 (0.7) p=.001
+2025                                          +1.3 (0.6) p=.04     | +1.4 (0.7) p=.05
+
+CONCURRENT CHANGES (2024-2026, dose x 2026 with dose trend; first choice private)
+baseline 2024-2026                            -12.3 (1.4) N=105,489
+first among programmes with same code 2024-26 -6.5 (1.3)  N=104,260
+applicants whose first choice continued       -4.8 (1.3)  N=85,689
+list length <= 10                             -10.5 (1.7) N=63,025
+first-choice university seats changed <25%    -9.8 (1.3)  N=67,228
+excl. Ilia State University first choices     -11.0 (1.6) N=96,568
+New programme codes: 2025: 55 of 710 (29% public, 7.0% of seats); 2026: 142 of 736 (72% public, 21.2% of seats)
+
+SIMULATION
+validation: same programme 75.7% / 73.7%; same sector (both placed) 93.2% / 95.6%
+mismatch direction (share of actually placed): simulated lower on list 18.8% / 15.3%; higher 2.6% / 3.7%; unplaced 2.8% / 7.3%
+capacity calibrated to observed placements: results unchanged (75.7% / 73.8%; zero-dose private 36.9 / 41.3)
+symmetric decomposition, zero-dose private share: rise 4.42; seats 0.98 (orders 1.00, 0.97); crowding-out 0.21 (orders 0.19, 0.22)
+20 subsamples (80% of applicants, seats x0.8): rise 4.37 (sd 0.11); seats 1.08 (sd 0.03); crowding-out 0.20 (sd 0.02)
+
+ZERO-DOSE GROUP (pre-reform grant chance < 5%)
+simulation sample: placed private 31.9 -> 40.4; first choice private, all applicants 26.3 -> 29.8; placed only 27.1 -> 29.9
+full analysis sample: placed private 31.9 -> 40.2; first choice private, all applicants 25.8 -> 29.4
+
+GEOGRAPHY (4 of 10 regions without a public university; exact permutation over 210 assignments)
+Tbilisi x dose x no-local: -12.7, permutation p = .029
+private x dose x no-local: -7.9, permutation p = .16
+private 2026 level shift, no-local: +7.2, permutation p = .10
+leave one region out (Tbilisi interaction / private level shift): Guria -15.5 / 9.6; Mtskheta-Mtianeti -11.7 / 7.2; Racha-Lechkhumi -12.7 / 7.1; Kvemo Kartli -8.9 / 3.4
+
+RANDOMISATION INFERENCE (5,000 permutations of the 100 percentile doses; trend-adjusted main specification)
+first choice: observed -9.7 (t -9.25); RI p = 0.0002 (coef and t); permuted 95% range [-2.85, 2.74]; max |coef| 4.86
+placement:    observed -13.0 (t -9.59); RI p = 0.0002 (coef and t); permuted 95% range [-4.03, 3.73]; max |coef| 7.22
+SHIFTED DOSE CURVE (dose(q+s); partial R2 x 1e4)
+first choice: s=0 12.6; s=10 15.4; s=20 16.8 (max); s=40 14.4
+placement:    s=0 17.2; s=10 19.5 (max); s=20 18.1; s=40 13.8
+
+GRANT VS ACCESS AT THE SAME SCORE (179 elective x composite-ventile cells; FE percentile x year, cell, municipality; measure trends; SE clustered pc x year)
+within pc-year sd: expected grant GEL 155; selective public rate 7.2 pp; corr -0.01
+first choice: grant -12.5 (1.9); access per 10pp -0.3 (0.5) | with elective x year FE: grant -6.6 (2.1); access -2.0 (0.6)
+placement:    grant -20.2 (2.2); access per 10pp +0.9 (0.5) | with elective x year FE: grant -14.9 (2.4); access -0.9 (0.7)
+event study, first choice, grant: 2019 -2.0, 2020 -9.8, 2021 -9.5, 2022 -10.2, 2023 -3.1, 2024 +2.0, 2026 -11.9
+event study, first choice, access: 2019 -1.6, 2020 -1.1, 2021 0.2, 2022 0.0, 2023 0.8, 2024 0.2, 2026 0.7

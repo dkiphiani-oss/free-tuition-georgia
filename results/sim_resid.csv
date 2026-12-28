@@ -1,0 +1,16 @@
+scenario,group,priv,not_enr
+S0,zero,36.9,13.9
+S0,mid,36.6,1.6
+S0,high,39.4,1.4
+S1,zero,41.3,24.6
+S1,mid,33.4,1.7
+S1,high,29.7,1.8
+S1 lists<= 10,zero,41.1,25.9
+S1 lists<= 10,mid,33.4,1.7
+S1 lists<= 10,high,29.7,1.8
+S1 lists<= 7,zero,40.9,27.0
+S1 lists<= 7,mid,33.4,2.2
+S1 lists<= 7,high,29.7,1.9
+S1 without new programs,zero,46.1,59.0
+S1 without new programs,mid,42.0,6.9
+S1 without new programs,high,29.2,3.3

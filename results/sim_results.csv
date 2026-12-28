@@ -1,0 +1,28 @@
+scenario,group,n,enrolled,priv,not_enr
+A0 actual 2025,zero,24723,20336,0.319,0.1774
+A0 actual 2025,mid,5494,5409,0.3424,0.0155
+A0 actual 2025,high,4121,4062,0.3973,0.0143
+A1 actual 2026,zero,25707,19813,0.4041,0.2293
+A1 actual 2026,mid,5712,5616,0.3228,0.0168
+A1 actual 2026,high,4285,4210,0.299,0.0175
+S0,zero,24723,21276,0.369,0.1394
+S0,mid,5494,5405,0.3658,0.0162
+S0,high,4121,4064,0.3942,0.0138
+S1,zero,25707,19384,0.4132,0.246
+S1,mid,5712,5613,0.3339,0.0173
+S1,high,4285,4207,0.2971,0.0182
+"S2 sim 2026, state capacity = 2025",zero,25707,19432,0.3973,0.2441
+"S2 sim 2026, state capacity = 2025",mid,5712,5571,0.3746,0.0247
+"S2 sim 2026, state capacity = 2025",high,4285,4198,0.313,0.0203
+"S2b sim 2026, state capacity x system factor",zero,25707,19826,0.4032,0.2288
+"S2b sim 2026, state capacity x system factor",mid,5712,5620,0.3253,0.0161
+"S2b sim 2026, state capacity x system factor",high,4285,4207,0.2966,0.0182
+S3b = S2b + seats for high-dose excess,zero,25707,20035,0.4013,0.2206
+S3b = S2b + seats for high-dose excess,mid,5712,5629,0.3091,0.0145
+S3b = S2b + seats for high-dose excess,high,4285,4207,0.2964,0.0182
+S1 seed1,zero,25707,19380,0.4131,0.2461
+S1 seed1,mid,5712,5613,0.334,0.0173
+S1 seed1,high,4285,4207,0.2971,0.0182
+S1 seed2,zero,25707,19381,0.4131,0.2461
+S1 seed2,mid,5712,5613,0.3339,0.0173
+S1 seed2,high,4285,4207,0.2971,0.0182

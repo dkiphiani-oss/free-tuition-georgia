@@ -1,0 +1,9 @@
+0,1,2,3
+fpriv,g only,"{'gp': (np.float64(-12.7), np.float64(1.9))}",279967
+fpriv,a only,"{'ap': (np.float64(-0.2), np.float64(0.5))}",279967
+fpriv,both,"{'gp': (np.float64(-12.5), np.float64(1.9)), 'ap': (np.float64(-0.3), np.float64(0.5))}",279967
+fpriv,both + elective x year,"{'gp': (np.float64(-6.6), np.float64(2.1)), 'ap': (np.float64(-2.0), np.float64(0.6))}",279967
+priv,g only,"{'gp': (np.float64(-20.5), np.float64(2.2))}",234452
+priv,a only,"{'ap': (np.float64(1.1), np.float64(0.5))}",234452
+priv,both,"{'gp': (np.float64(-20.2), np.float64(2.2)), 'ap': (np.float64(0.9), np.float64(0.5))}",234452
+priv,both + elective x year,"{'gp': (np.float64(-14.9), np.float64(2.4)), 'ap': (np.float64(-0.9), np.float64(0.7))}",234452
