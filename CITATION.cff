@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the aggregate results, please cite the paper and this repository."
+title: "Replication package: Free Tuition, Rationed Seats: Demand and Allocation after Georgia's 2026 Reform"
+type: software
+authors:
+  - name: "dkiphiani-oss"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/dkiphiani-oss/free-tuition-georgia"
+keywords:
+  - higher education finance
+  - free tuition
+  - centralised admissions
+  - deferred acceptance
+  - Georgia
+preferred-citation:
+  type: article
+  title: "Free Tuition, Rationed Seats: Demand and Allocation after Georgia's 2026 Reform"
+  authors:
+    - name: "dkiphiani-oss"
+  year: 2027
+  status: submitted

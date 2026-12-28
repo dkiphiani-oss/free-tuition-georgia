@@ -1,0 +1,18 @@
+# Confidential NAEC extracts: never commit
+data/naec/*
+!data/naec/README.md
+data/ehec/
+*.xlsx
+# Applicant-level intermediate files (pseudonymous individual records)
+*.pkl
+*.npz
+*.parquet
+code/out/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+hdenv/
+.ipynb_checkpoints/
+.DS_Store
