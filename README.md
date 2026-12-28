@@ -1,8 +1,11 @@
 # Replication package: Free Tuition, Rationed Seats
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25713774.svg)](https://doi.org/10.5281/zenodo.25713774)
+
 **Paper:** *Free Tuition, Rationed Seats: Demand and Allocation after Georgia's 2026 Reform*
-**Author:** dkiphiani-oss (GitHub)
+**Author:** Davit Kiphiani, Georgian National University - SEU
 **Repository:** https://github.com/dkiphiani-oss/free-tuition-georgia
+**Archived version:** Zenodo, https://doi.org/10.5281/zenodo.25713774
 
 The repository has three parts:
 
@@ -198,6 +201,8 @@ All files are aggregates: coefficients, group means and cell counts. The smalles
 - **NAEC records:** not covered by these licences and not distributed.
 
 Please cite the paper and this repository. See `CITATION.cff`.
+
+> Kiphiani, D. (2026). *Replication package: Free tuition, rationed seats* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25713774
 
 ## 6. Use of AI tools
 
