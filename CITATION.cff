@@ -3,7 +3,9 @@ message: "If you use this code or the aggregate results, please cite the paper a
 title: "Replication package: Free Tuition, Rationed Seats: Demand and Allocation after Georgia's 2026 Reform"
 type: software
 authors:
-  - name: "dkiphiani-oss"
+  - family-names: "Kiphiani"
+    given-names: "Davit"
+    affiliation: "Georgian National University - SEU"
 version: "1.0.0"
 date-released: "2026-12-28"
 license: MIT
@@ -18,6 +20,7 @@ preferred-citation:
   type: article
   title: "Free Tuition, Rationed Seats: Demand and Allocation after Georgia's 2026 Reform"
   authors:
-    - name: "dkiphiani-oss"
+  - family-names: "Kiphiani"
+    given-names: "Davit"
   year: 2027
   status: submitted
